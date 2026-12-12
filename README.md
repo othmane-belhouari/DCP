@@ -12,7 +12,7 @@ Portfolio personnel d'un développeur Full Stack, construit avec **React + Vite 
 - **Icônes en SVG inline** (aucune dépendance externe) et palette sombre « obsidienne ».
 - **6 projets** : 3 captures réelles + 3 covers dégradés designés.
 - **Accessibilité** : focus clavier visible, `prefers-reduced-motion` respecté, repli propre si WebGL est indisponible.
-
+-addnew
 ## 🚀 Démarrer
 
 ```bash
