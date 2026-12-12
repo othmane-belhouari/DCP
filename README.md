@@ -22,6 +22,8 @@ npm run build    # build de production dans /dist
 npm run preview  # prévisualise le build de production
 ```
 
+
+
 > Node.js 18+ recommandé.
 
 ## 🛠️ Personnaliser
